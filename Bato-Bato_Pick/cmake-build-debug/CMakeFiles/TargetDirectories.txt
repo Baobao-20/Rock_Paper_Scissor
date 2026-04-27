@@ -1,0 +1,3 @@
+C:/Users/rrrie/OneDrive/Desktop/Bato-Bato_Pick/cmake-build-debug/CMakeFiles/Bato_Bato_Pick.dir
+C:/Users/rrrie/OneDrive/Desktop/Bato-Bato_Pick/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/rrrie/OneDrive/Desktop/Bato-Bato_Pick/cmake-build-debug/CMakeFiles/rebuild_cache.dir
